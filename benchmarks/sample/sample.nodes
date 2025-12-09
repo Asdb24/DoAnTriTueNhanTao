@@ -1,0 +1,18 @@
+# Sample ISPD-like benchmark for testing
+# Format: cell_name width height [terminal]
+
+UCLA nodes 1.0
+
+NumNodes : 10
+NumTerminals : 2
+
+c1 10 10
+c2 15 10
+c3 10 15  
+c4 20 10
+c5 10 10
+c6 12 12
+c7 8 8
+c8 15 15
+t1 5 5 terminal
+t2 5 5 terminal

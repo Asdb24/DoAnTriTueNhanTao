@@ -1,0 +1,29 @@
+UCLA nodes 1.0
+
+NumNodes : 24
+NumTerminals : 4
+
+c0 5 19
+c1 23 29
+c2 25 14
+c3 11 16
+c4 26 6
+c5 19 23
+c6 22 24
+c7 26 28
+c8 20 16
+c9 8 10
+c10 21 26
+c11 28 6
+c12 28 27
+c13 23 12
+c14 11 10
+c15 27 27
+c16 23 12
+c17 30 18
+c18 6 14
+c19 21 29
+t0 5 5 terminal
+t1 5 5 terminal
+t2 5 5 terminal
+t3 5 5 terminal

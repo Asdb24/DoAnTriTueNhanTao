@@ -1,0 +1,36 @@
+# Sample scl (row) file
+# Defines placement rows
+
+UCLA scl 1.0
+
+NumRows : 3
+
+CoreRow Horizontal
+  Coordinate : 0
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 100
+End
+
+CoreRow Horizontal
+  Coordinate : 30
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 100
+End
+
+CoreRow Horizontal
+  Coordinate : 60
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 100
+End

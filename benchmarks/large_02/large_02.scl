@@ -1,0 +1,334 @@
+UCLA scl 1.0
+
+NumRows : 33
+
+CoreRow Horizontal
+  Coordinate : 0
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 30
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 60
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 90
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 120
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 150
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 180
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 210
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 240
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 270
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 300
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 330
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 360
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 390
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 420
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 450
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 480
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 510
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 540
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 570
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 600
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 630
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 660
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 690
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 720
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 750
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 780
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 810
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 840
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 870
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 900
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 930
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
+CoreRow Horizontal
+  Coordinate : 960
+  Height : 30
+  Sitewidth : 1
+  Sitespacing : 1
+  Siteorient : 1
+  Sitesymmetry : 1
+  SubrowOrigin : 0 NumSites : 1000
+End
+
